@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 모디파이어 락 배지에 표시하는 하얀 선 미니멀 자물쇠 벡터 드로어블 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="12dp"
+    android:height="12dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+
+    <path
+        android:pathData="M7,9 V6.5 C7,4.84 8.34,3.5 10,3.5 C11.66,3.5 13,4.84 13,6.5 V9"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <path
+        android:pathData="M5.5,9 H14.5 C15.33,9 16,9.67 16,10.5 V15.5 C16,16.33 15.33,17 14.5,17 H5.5 C4.67,17 4,16.33 4,15.5 V10.5 C4,9.67 4.67,9 5.5,9 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

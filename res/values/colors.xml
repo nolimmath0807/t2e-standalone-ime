@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Graphite 모노크롬 및 라이트 다이얼로그 색상 팔레트 -->
+<resources>
+    <color name="bg_bar">#FF0E0E10</color>
+    <color name="bg_badge">#FF1C1C1F</color>
+    <color name="bg_badge_pressed">#FF323236</color>
+    <color name="bg_badge_active">#FF2C2C30</color>
+    <color name="bg_panel">#FF121215</color>
+    <color name="bg_panel_item">#FF1C1C1F</color>
+    <color name="bg_panel_item_pressed">#FF323236</color>
+    <color name="border_subtle">#FF2D2D31</color>
+    <color name="border_strong">#FF46464B</color>
+    <color name="text_primary">#FFEDEDED</color>
+    <color name="text_secondary">#FFA1A1A6</color>
+    <color name="text_muted">#FF787880</color>
+    <color name="text_accent">#FFEDEDED</color>
+    <color name="divider">#FF202024</color>
+    <color name="settings_bg">#FF0B0B0D</color>
+    <color name="settings_card">#FF151518</color>
+    <color name="danger">#FFE5484D</color>
+    <color name="status_active">#FF4CC38A</color>
+    <color name="status_standby">#FFE5A93C</color>
+    <color name="bg_chip_selected">#FF26262A</color>
+    <color name="light_dialog_bg">#FFFFFFFF</color>
+    <color name="light_text_primary">#FF171717</color>
+    <color name="light_text_secondary">#FF52525B</color>
+</resources>

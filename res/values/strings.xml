@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- kr.t2e.koreanime 앱 UI 문자열 리소스 -->
+<resources>
+    <!-- 앱 및 입력기 서브타입 -->
+    <string name="app_name">T2E 한글 키보드</string>
+    <string name="settings_title">T2E 한글 키보드 설정</string>
+    <string name="version_footer">T2E 한글 키보드 1.2.0</string>
+    <string name="subtype_ko">한국어 (두벌식)</string>
+    <string name="subtype_en">English (QWERTY)</string>
+
+    <!-- 한/영 상태 배지 및 토스트 -->
+    <string name="badge_ko">한</string>
+    <string name="badge_en">EN</string>
+    <string name="toast_ko">한글</string>
+    <string name="toast_en">EN</string>
+
+    <!-- 하단 툴바 버튼 -->
+    <string name="btn_clip">클립</string>
+    <string name="btn_sym">기호</string>
+    <string name="btn_voice">음성</string>
+    <string name="btn_settings">설정</string>
+
+    <!-- 클립보드 패널 -->
+    <string name="clip_title">최근 클립보드</string>
+    <string name="clip_clear">전체 삭제</string>
+    <string name="clip_empty">복사한 기록이 없습니다.</string>
+
+    <!-- 기호·이모지 패널 탭 및 제어 -->
+    <string name="tab_custom">내 기호</string>
+    <string name="tab_num_edit">123/편집</string>
+    <string name="tab_symbol">기호</string>
+    <string name="tab_emoji">이모지</string>
+    <string name="btn_close">닫기</string>
+
+    <!-- 자동 숫자패드 타이틀 -->
+    <string name="numpad_title_number">숫자 입력</string>
+    <string name="numpad_title_phone">전화번호 입력</string>
+
+    <!-- IME 활성화 상태 및 권한 -->
+    <string name="section_status">상태 · 준비</string>
+    <string name="status_dot_active">활성</string>
+    <string name="status_dot_standby">대기</string>
+    <string name="status_dot_off">미활성</string>
+    <string name="ime_status_active">현재 T2E 한글 키보드가 선택되어 있습니다.</string>
+    <string name="ime_status_enabled">활성화됨. 아래 버튼으로 키보드를 선택하세요.</string>
+    <string name="ime_status_disabled">아직 활성화되지 않았습니다. 먼저 입력기를 켜세요.</string>
+    <string name="btn_open_ime_settings">입력기 활성화</string>
+    <string name="btn_pick_ime">키보드 선택</string>
+    <string name="btn_grant_notification">알림 권한 허용 (한/영 토스트 표시)</string>
+    <string name="tip_system_shortcut">T2E 설정 › 바로가기에서 Fn·Sym 기본 할당을 해제하면 모든 단축키가 동작합니다.</string>
+
+    <!-- UI 테마 및 색상 -->
+    <string name="section_theme">UI 테마 · 색상</string>
+    <string name="label_theme_custom">배경 · 키 · 강조색 직접 지정</string>
+    <string name="action_edit_chevron">편집 ›</string>
+    <string name="chevron_right">›</string>
+    <string name="preset_monochrome">모노크롬</string>
+    <string name="preset_oled_black">퓨어 블랙</string>
+    <string name="preset_light">라이트</string>
+    <string name="preset_forest">포레스트</string>
+    <string name="preset_amber">앰버</string>
+    <string name="preset_slate">슬레이트</string>
+    <string name="preset_custom">직접 지정</string>
+
+    <!-- 입력 동작 -->
+    <string name="section_input">입력 동작</string>
+    <string name="label_toggle_key">한/영 전환 키</string>
+    <string name="opt_long_press_double">길게 눌러 쌍자음·ㅒ·ㅖ 입력 (Q W E R T O P)</string>
+    <string name="opt_double_tap_consonant">자음 빠르게 두 번 눌러 쌍자음 (Q W E R T)</string>
+    <string name="opt_space_double_period">스페이스바 두 번 눌러 마침표 입력</string>
+    <string name="opt_fn_as_ctrl">Fn 홀드를 Ctrl 편집 단축키로 사용</string>
+    <string name="opt_sym_long_voice">Sym 길게 눌러 음성 입력 호출</string>
+    <string name="opt_auto_english_email_url">이메일·주소창 자동 영문 입력</string>
+    <string name="opt_show_lang_toast">한/영 전환 시 토스트 알림 표시</string>
+    <string name="opt_haptic_feedback">하단 버튼 터치 햅틱 피드백</string>
+
+    <!-- 하단 바 및 키패드 설정 -->
+    <string name="section_bar_keypad">하단 바 · 키패드</string>
+    <string name="label_bar_size">하단 바 크기</string>
+    <string name="bar_size_compact">컴팩트</string>
+    <string name="bar_size_standard">표준</string>
+    <string name="bar_size_large">크게</string>
+    <string name="section_candidates">추천단어 줄·툴바</string>
+    <string name="opt_show_candidate_bar">하단 1줄 추천단어 바 표시</string>
+    <string name="opt_show_number_row">상시 숫자 줄 표시 (1~0)</string>
+    <string name="opt_show_quick_symbol_row">하단 빠른 기호 줄 표시 (, \' ! ? .)</string>
+    <string name="opt_alt_wer_select">후보 표시 중 Alt+W/E/R로 1~3번 선택</string>
+
+    <!-- 사전·기호·데이터 관리 -->
+    <string name="section_data">사전 · 데이터</string>
+    <string name="btn_manage_shortcuts">사용자 단축어 관리</string>
+    <string name="btn_manage_symbols">내 기호·이모지 편집</string>
+    <string name="btn_clear_user_dict">학습 사전 초기화</string>
+    <string name="btn_reset_settings">설정 기본값 복원</string>
+
+    <!-- 즉석 입력 테스트 -->
+    <string name="section_test">즉석 입력 테스트</string>
+    <string name="chip_mode_general">일반</string>
+    <string name="chip_mode_email">이메일</string>
+    <string name="chip_mode_uri">URL</string>
+    <string name="chip_mode_password">비번</string>
+    <string name="chip_mode_number">숫자</string>
+    <string name="chip_mode_phone">전화</string>
+    <string name="hint_test_input">물리 키보드로 바로 입력해 보세요</string>
+
+    <!-- 단축키 안내 및 음성 입력 오류 -->
+    <string name="title_cheatsheet">단축키 안내</string>
+    <string name="text_cheatsheet">• Alt+Space — 한/영 전환\n• Q W E R T O P 길게 누르기 — 쌍자음·ㅒ·ㅖ 입력\n• Fn+C/V/X/A/Z — 복사·붙여넣기·잘라내기·전체선택·실행취소\n• Fn+I/J/K/L — 커서 이동\n• Tab·Fn+W/E/R — 후보 선택\n• Sym 짧게 누르기 — 기호 패널 / 길게 누르기 — 음성 입력\n• ESC — 열린 패널·조합 닫기\n• 모디파이어 배지(Alt/⇧) 탭 — 락 즉시 해제\n• 하단 기호 길게 누르기 — 보조 기호 입력\n• 기기 재부팅 후 기본 키보드로 바뀌면 T2E 한글 키보드를 다시 선택해 주세요.</string>
+    <string name="voice_unavailable">사용 가능한 음성 입력기가 없습니다.</string>
+</resources>

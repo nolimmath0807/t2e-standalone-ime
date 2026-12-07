@@ -1,0 +1,21 @@
+# t2e-standalone-ime 프로젝트의 Git 추적 제외 규칙을 정의한다
+
+# 로컬 빌드 및 서명 산출물
+build/
+dist/
+*.apk
+*.apk.idsig
+*.dex
+*.class
+*.keystore
+*.jks
+*.pass
+
+# 작업 캐시 및 환경 파일
+.agent/
+.DS_Store
+.ruff_cache/
+
+# 임시 파일 및 로그
+*.tmp
+*.log

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- T2E 물리 쿼티 키보드 런처 아이콘 벡터 드로어블 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- 둥근 다크 슬레이트 외곽 배경 -->
+    <path
+        android:fillColor="#FF1C1F26"
+        android:pathData="M12,2 H36 A10,10 0 0,1 46,12 V36 A10,10 0 0,1 36,46 H12 A10,10 0 0,1 2,36 V12 A10,10 0 0,1 12,2 Z" />
+
+    <!-- 외곽 배경 안쪽 미세 테두리 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF2E3440"
+        android:strokeWidth="1"
+        android:pathData="M12,2.5 H36 A9.5,9.5 0 0,1 45.5,12 V36 A9.5,9.5 0 0,1 36,45.5 H12 A9.5,9.5 0 0,1 2.5,36 V12 A9.5,9.5 0 0,1 12,2.5 Z" />
+
+    <!-- 상단 블루 상태 인디케이터 바 -->
+    <path
+        android:fillColor="#FF60A5FA"
+        android:pathData="M19,7.5 H29 A1,1 0 0,1 29,9.5 H19 A1,1 0 0,1 19,7.5 Z" />
+
+    <!-- 물리 쿼티 키보드 베이스 트레이 -->
+    <path
+        android:fillColor="#FF12141A"
+        android:strokeColor="#FF2A313E"
+        android:strokeWidth="0.8"
+        android:pathData="M10,12.5 H38 A5,5 0 0,1 43,17.5 V35.5 A5,5 0 0,1 38,40.5 H10 A5,5 0 0,1 5,35.5 V17.5 A5,5 0 0,1 10,12.5 Z" />
+
+    <!-- 1행 쿼티 키캡 5개 -->
+    <group android:name="row_top">
+        <path
+            android:fillColor="#FF3B4457"
+            android:pathData="M8.7,15.5 h3 a1.2,1.2 0 0,1 1.2,1.2 v3.6 a1.2,1.2 0 0,1 -1.2,1.2 h-3 a1.2,1.2 0 0,1 -1.2,-1.2 v-3.6 a1.2,1.2 0 0,1 1.2,-1.2 z" />
+        <path
+            android:fillColor="#FF3B4457"
+            android:pathData="M15.6,15.5 h3 a1.2,1.2 0 0,1 1.2,1.2 v3.6 a1.2,1.2 0 0,1 -1.2,1.2 h-3 a1.2,1.2 0 0,1 -1.2,-1.2 v-3.6 a1.2,1.2 0 0,1 1.2,-1.2 z" />
+        <path
+            android:fillColor="#FF3B4457"
+            android:pathData="M22.5,15.5 h3 a1.2,1.2 0 0,1 1.2,1.2 v3.6 a1.2,1.2 0 0,1 -1.2,1.2 h-3 a1.2,1.2 0 0,1 -1.2,-1.2 v-3.6 a1.2,1.2 0 0,1 1.2,-1.2 z" />
+        <path
+            android:fillColor="#FF3B4457"
+            android:pathData="M29.4,15.5 h3 a1.2,1.2 0 0,1 1.2,1.2 v3.6 a1.2,1.2 0 0,1 -1.2,1.2 h-3 a1.2,1.2 0 0,1 -1.2,-1.2 v-3.6 a1.2,1.2 0 0,1 1.2,-1.2 z" />
+        <path
+            android:fillColor="#FF3B4457"
+            android:pathData="M36.3,15.5 h3 a1.2,1.2 0 0,1 1.2,1.2 v3.6 a1.2,1.2 0 0,1 -1.2,1.2 h-3 a1.2,1.2 0 0,1 -1.2,-1.2 v-3.6 a1.2,1.2 0 0,1 1.2,-1.2 z" />
+    </group>
+
+    <!-- 2행 쿼티 키캡 5개 -->
+    <group android:name="row_middle">
+        <path
+            android:fillColor="#FF3B4457"
+            android:pathData="M8.7,23.5 h3 a1.2,1.2 0 0,1 1.2,1.2 v3.6 a1.2,1.2 0 0,1 -1.2,1.2 h-3 a1.2,1.2 0 0,1 -1.2,-1.2 v-3.6 a1.2,1.2 0 0,1 1.2,-1.2 z" />
+        <path
+            android:fillColor="#FF3B4457"
+            android:pathData="M15.6,23.5 h3 a1.2,1.2 0 0,1 1.2,1.2 v3.6 a1.2,1.2 0 0,1 -1.2,1.2 h-3 a1.2,1.2 0 0,1 -1.2,-1.2 v-3.6 a1.2,1.2 0 0,1 1.2,-1.2 z" />
+        <path
+            android:fillColor="#FF3B4457"
+            android:pathData="M22.5,23.5 h3 a1.2,1.2 0 0,1 1.2,1.2 v3.6 a1.2,1.2 0 0,1 -1.2,1.2 h-3 a1.2,1.2 0 0,1 -1.2,-1.2 v-3.6 a1.2,1.2 0 0,1 1.2,-1.2 z" />
+        <path
+            android:fillColor="#FF3B4457"
+            android:pathData="M29.4,23.5 h3 a1.2,1.2 0 0,1 1.2,1.2 v3.6 a1.2,1.2 0 0,1 -1.2,1.2 h-3 a1.2,1.2 0 0,1 -1.2,-1.2 v-3.6 a1.2,1.2 0 0,1 1.2,-1.2 z" />
+        <path
+            android:fillColor="#FF3B4457"
+            android:pathData="M36.3,23.5 h3 a1.2,1.2 0 0,1 1.2,1.2 v3.6 a1.2,1.2 0 0,1 -1.2,1.2 h-3 a1.2,1.2 0 0,1 -1.2,-1.2 v-3.6 a1.2,1.2 0 0,1 1.2,-1.2 z" />
+    </group>
+
+    <!-- 3행 좌측 기능키, 중앙 블루 스페이스바, 우측 블루 엔터키 -->
+    <group android:name="row_bottom">
+        <path
+            android:fillColor="#FF3B4457"
+            android:pathData="M8.7,31.5 h3 a1.2,1.2 0 0,1 1.2,1.2 v3.6 a1.2,1.2 0 0,1 -1.2,1.2 h-3 a1.2,1.2 0 0,1 -1.2,-1.2 v-3.6 a1.2,1.2 0 0,1 1.2,-1.2 z" />
+        <path
+            android:fillColor="#FF2563EB"
+            android:pathData="M15.9,31.5 h16.2 a1.5,1.5 0 0,1 1.5,1.5 v3 a1.5,1.5 0 0,1 -1.5,1.5 h-16.2 a1.5,1.5 0 0,1 -1.5,-1.5 v-3 a1.5,1.5 0 0,1 1.5,-1.5 z" />
+        <path
+            android:fillColor="#FF93C5FD"
+            android:pathData="M21.1,33.9 h5.8 a0.6,0.6 0 0,1 0,1.2 h-5.8 a0.6,0.6 0 0,1 0,-1.2 z" />
+        <path
+            android:fillColor="#FF3B82F6"
+            android:pathData="M36.3,31.5 h3 a1.2,1.2 0 0,1 1.2,1.2 v3.6 a1.2,1.2 0 0,1 -1.2,1.2 h-3 a1.2,1.2 0 0,1 -1.2,-1.2 v-3.6 a1.2,1.2 0 0,1 1.2,-1.2 z" />
+    </group>
+
+</vector>
